@@ -12,7 +12,7 @@ import java.util.UUID;
 
 public interface EventRepository extends JpaRepository<Event, UUID> {
     @Query("SELECT e FROM Event e LEFT JOIN FETCH e.address a WHERE e.date >= :currentDate")
-    public Page<Event> findUpcomingEvents(@Param("currentDate") Date currentDate, Pageable pageable);
+    Page<Event> findUpcomingEvents(@Param("currentDate") Date currentDate, Pageable pageable);
 
     @Query("SELECT e FROM Event e " +
             "LEFT JOIN Address a ON a.event = e " +

@@ -1,17 +1,14 @@
 package com.projetoteste.api.services;
 
-import com.projetoteste.api.domain.address.Address;
 import com.projetoteste.api.domain.event.Event;
 import com.projetoteste.api.domain.event.EventRequestDTO;
 import com.projetoteste.api.domain.event.EventResponseDTO;
-import com.projetoteste.api.repositories.AddressRepository;
 import com.projetoteste.api.repositories.EventRepository;
 import org.jspecify.annotations.NonNull;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
-import org.springframework.orm.jpa.vendor.Database;
 import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;
 

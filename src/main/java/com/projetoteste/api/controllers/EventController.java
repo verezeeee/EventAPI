@@ -6,7 +6,6 @@ import com.projetoteste.api.domain.event.EventRequestDTO;
 import com.projetoteste.api.domain.event.EventResponseDTO;
 import com.projetoteste.api.services.EventService;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.data.domain.Page;
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
